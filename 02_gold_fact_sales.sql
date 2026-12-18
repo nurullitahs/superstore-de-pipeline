@@ -1,8 +1,8 @@
 -- =========================================================================
 -- Gold Layer Transformation: Fact Sales (Star Schema)
 -- Project: superstore-analytics-prod
--- Description: Menggabungkan master_data, order_data, dan customer_data
---              menjadi tabel analitik siap pakai dengan Partitioning & Clustering
+-- Description: Joins master_data, order_data, and customer_data
+--              into an analytics-ready table with Partitioning & Clustering
 -- =========================================================================
 
 CREATE OR REPLACE TABLE `superstore-analytics-prod.gold.fact_sales`
@@ -24,7 +24,7 @@ SELECT
   m.country,
   m.state,
   m.city,
-  -- Pembersihan simbol mata uang & casting aman ke FLOAT64
+  -- Clean currency symbols & safely cast to FLOAT64
   SAFE_CAST(TRIM(REPLACE(CAST(m.sales AS STRING), '$', '')) AS FLOAT64) AS sales,
   m.quantity,
   m.discount,
