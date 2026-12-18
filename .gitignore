@@ -1,0 +1,22 @@
+# Data files (hindari upload dataset besar atau sensitif ke repo publik)
+*.csv
+*.parquet
+output_parquet/
+
+# Credentials & Environment Variables
+*.json
+.env
+.env.*
+
+# Python cache & virtual environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# IDE & OS files
+.DS_Store
+.vscode/
+.idea/
