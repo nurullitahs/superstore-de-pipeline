@@ -1,4 +1,4 @@
-# Data files (hindari upload dataset besar atau sensitif ke repo publik)
+# Data files (prevent uploading large or sensitive datasets to public repositories)
 *.csv
 *.parquet
 output_parquet/
